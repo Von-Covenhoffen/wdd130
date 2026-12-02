@@ -193,7 +193,8 @@ form {
 .adventure {
     display: flex;
     justify-content: space-evenly;
-    align-items: center;
+    align-items: flex-start;
+    gap: 1rem;
 
 }
 
@@ -201,6 +202,14 @@ form {
     margin-top: 15px;
     max-width: 9rem;
     height: fit-content;
+}
+
+.adventure figcaption {
+    text-align: center;
+    width: 100%;
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+
 }
 
 /* Contact.html primary classes */
@@ -233,6 +242,7 @@ form {
     max-width: 24rem;
     height: 24rem;
     min-width: 280px;
+    border: none;
 }
 
 .map form {
