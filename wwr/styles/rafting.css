@@ -233,9 +233,12 @@ form {
     margin-bottom: 0.5rem;
 }
 
-.map h4 {
+.map p {
     text-align: center;
-    margin: .5rem;
+    margin: .1rem;
+    padding: 2.5px;
+    font-size: 1.1rem;
+    font-weight: 700;
 }
 
 .map iframe {
