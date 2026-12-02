@@ -246,17 +246,14 @@ form {
     display: grid;
     grid-template-columns: 140px 1fr;
     align-items: center;
-    justify-content: left;
+    width: 100%;
+
 }
 
 .radio-boxes {
-    display: grid;
-    flex-direction: 140px 1fr;
-    align-items: start;
+    display: flex;
+    flex-direction: column;
     gap: 0.4rem;
-    grid-column: 1;
-    grid-row: 1/ span 3;
-    margin: 0;
     font-weight: 500;
 }
 
@@ -267,8 +264,9 @@ form {
 
 .radio-boxes div {
     display: flex;
+    align-items: center;
     gap: 0.4rem;
-    margin-left: 1.2rem;
+
 }
 
 input[type="text"],
@@ -283,12 +281,17 @@ textarea {
 }
 
 .radio-group {
-    display: flex;
+    display: grid;
+    grid-template-columns: 140px 1fr;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: flex-start;
+    gap: .5rem;
+    width: 100%;
 
 }
 
-.radio-group label {
-    justify-content: right;
+.message-row {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
 }
