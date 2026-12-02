@@ -145,7 +145,7 @@ button {
     width: 100%;
     background-color: #e0e0e0;
     color: var(--accent1-color);
-    border: 1px solid rgb(112, 112, 112)0e0;
+    border: 1px solid rgb(112, 112, 112);
     border-radius: .3rem;
     padding: .3rem;
     font-size: 1.2rem;
