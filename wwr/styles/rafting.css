@@ -324,6 +324,7 @@ textarea {
 
 .trips figcaption {
     font-size: 20px;
+    margin-bottom: 6rem;
 }
 
 .rapids article {
@@ -361,9 +362,8 @@ textarea {
 .scenery {
     position: relative;
     display: block;
-    margin-top: 200px;
-    margin-bottom: 15rem;
-    width: 97%;
+    margin: 0;
+    width: 100%;
     height: 30rem;
     background-color: var(--accent1-color);
     color: var(--primary-color);
@@ -376,6 +376,22 @@ textarea {
     max-width: 30rem;
     height: fit-content;
 
+}
+
+.two img {
+    position: relative;
+    top: 6.4rem;
+    left: 20rem;
+    max-width: 30rem;
+    height: fit-content;
+}
+
+.three img {
+    position: relative;
+    top: 5.4rem;
+    left: 2rem;
+    max-width: 32rem;
+    height: fit-content;
 }
 
 .scenery h1 {
@@ -398,13 +414,47 @@ textarea {
 
 .scenery form {
     top: 7.2rem;
-    left: 23.5rem;
+    left: 25.5rem;
     position: absolute;
     display: inline;
     background-color: var(--accent1-color);
     border: 3.5px solid var(--primary-color);
     text-align: center;
-    width: 26rem;
+    width: 24rem;
+    height: auto;
+    min-height: 14rem;
+    color: var(--primary-color);
+    padding: 1.5rem 1.25rem 1.25rem;
+    gap: 0.75rem;
+    box-shadow: 2px 1px 6px 1px black;
+}
+
+.two form {
+    top: 9.5rem;
+    left: 2rem;
+    position: absolute;
+    display: inline;
+    background-color: var(--accent1-color);
+    border: 3.5px solid var(--primary-color);
+    text-align: center;
+    width: 24rem;
+    height: auto;
+    min-height: 14rem;
+    color: var(--primary-color);
+    padding: 1.5rem 1.25rem 1.25rem;
+    gap: 0.75rem;
+    box-shadow: 2px 1px 6px 1px black;
+}
+
+.three form {
+    top: 8.4rem;
+    left: 26.5rem;
+    position: absolute;
+    display: inline;
+    background-color: var(--accent1-color);
+    border: 3.5px solid var(--primary-color);
+    text-align: center;
+    width: 24rem;
     height: auto;
     min-height: 14rem;
     color: var(--primary-color);
@@ -516,6 +566,7 @@ textarea {
 }
 
 .purpose {
+    margin-top: 30px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     background-color: var(--accent1-color);
@@ -573,4 +624,61 @@ ul li::marker {
 
 .border {
     border: 2px solid var(--primary-color);
+}
+
+table {
+    margin: 2rem auto;
+    margin-top: 0;
+    width: 100%;
+    max-width: 700px;
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+    text-align: center;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+thead {
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+}
+
+th,
+td {
+    padding: 1rem;
+    border: 1px solid var(--primary-color);
+    font-weight: 500;
+}
+
+thead th {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+thead th,
+tfoot tr {
+    font-weight: 700;
+}
+
+th:first-child,
+td:first-child {
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: .02rem;
+}
+
+.table-content {
+    background-color: var(--accent1-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--primary-color);
+
+}
+
+.table-content p {
+    font-size: 30px;
+    font-family: var(--heading-font);
+    opacity: 1;
+    font-weight: 700;
 }
