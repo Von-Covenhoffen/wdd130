@@ -399,7 +399,7 @@ textarea {
     height: fit-content;
 }
 
-.scenery h1 {
+.scenery h3 {
     position: static;
     opacity: 1;
     margin: 0 0 0.5rem;
@@ -407,6 +407,8 @@ textarea {
     font-size: 1.5rem;
     line-height: 1.2;
     font-weight: bolder;
+    font-family: var(--heading-font);
+    color: var(--primary-color);
 }
 
 .scenery p {
