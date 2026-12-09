@@ -749,3 +749,14 @@ td:first-child {
     color: inherit;
     line-height: normal;
 }
+
+tfoot {
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+}
+
+tfoot th,
+tfoot td {
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+}
