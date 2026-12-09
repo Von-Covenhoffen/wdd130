@@ -164,6 +164,11 @@ form {
     width: 150px;
 }
 
+.hero article h2 {
+    opacity: 1;
+    background-color: transparent;
+}
+
 .socialmedia {
     display: flex;
     justify-content: end;
