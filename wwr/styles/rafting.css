@@ -735,3 +735,16 @@ td:first-child {
     font-size: 0.9rem;
     border-width: 1px;
 }
+
+.rapids.hero article h2 {
+    font-family: var(--body-font);
+    font-size: 16px;
+    font-weight: normal;
+    margin: 20px;
+    padding: 8px;
+    width: auto;
+    background-color: transparent;
+    opacity: 1;
+    color: inherit;
+    line-height: normal;
+}
